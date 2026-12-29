@@ -1,6 +1,8 @@
 # Notech5/Fortis: 
 My fork of the main GitHub repo for COMP3010. The original can be found here: https://github.com/kenobicjj/Fortis
 
+Original readme can be found below:
+
 
 <img width="410" height="153" alt="ChatGPT Image Sep 21, 2026, 07_58_18 AM" src="https://github.com/user-attachments/assets/8c417fd3-1622-4879-a2e4-f0bfe9040d3e" />
 
